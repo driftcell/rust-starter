@@ -16,8 +16,8 @@ check:
     @just test
 
 [group('dev')]
-run profile="debug":
-    @cargo run {{ if profile == "release" { "--release" } else { "" } }}
+run profile="dev":
+    @cargo run --profile {{ profile }}
 
 [group('dev')]
 test package="":
